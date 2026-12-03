@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeFpoTlVlV001K1NnWUNMMXhBRVQ1dlZVbXYyQ0psSGtoLzFkZEk0eXVhK3V5NGpQWUFXa1dpdkRwSU9rMkxYSHZnTndrbExXRUlvd0taYjd0d3Z6VkFsZ29QZFQ3MEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTExODMzCWZpbGU6UFVSUC1MYXVuY2hlci0wLjEuNi1XaW5kb3dzLXg2NC5leGUJdmVyc2lvbjowLjEuNgpYaUN0L1YyNVA1dnJvaGJGNzIyMjk3NUtoSWYvbkFuQy9Za1lVbVRCRjcvYmM2NkV2TkFqZ1oreHprM2VaUXJUd0d4dFp6bTdNMzBLY09vMnZFNW9Ddz09Cg==",
+      "url": "https://github.com/PurpLauncherOfficial/purp-launcher/releases/download/v0.1.6/PURP-Launcher-0.1.6-Windows-x64.exe"
+    }
+  },
+  "pub_date": "2026-11-29T00:23:54Z",
+  "version": "0.1.6",
+  "notes": "Единый каталог из пяти источников, описания и оригинальные изображения, прямая загрузка доступных файлов и предупреждения о сторонних ресурсах. Исправлены установка Java и обязательные зависимости Oculus. Стабильные версии в создании сборки, режим на один запуск внутри сборки с «Выкл.», главная без прокрутки и новый переключатель фильтра."
+}
